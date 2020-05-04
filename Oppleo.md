@@ -6,4 +6,4 @@ Oppleo uses modbus interfacing to connect with a kWh meter. loggin readings.
 
 Oppleo is build using Python3/Flask and runs on a Raspberry Pi (4).
 
- 
+To install use the readme.md file in the root. To configure backups use the readme.md file in `db/backup/`. 
